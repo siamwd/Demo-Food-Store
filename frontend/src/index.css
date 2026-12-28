@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-cream text-ink font-sans antialiased; }
+  :focus-visible { @apply outline-none ring-2 ring-brand ring-offset-2; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1280px] px-4 sm:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 min-h-[44px] font-bold transition active:scale-[.98] disabled:opacity-50 disabled:pointer-events-none; }
+  .btn-brand { @apply btn bg-brand text-white hover:bg-brand-dark; }
+  .btn-ink { @apply btn bg-ink text-white hover:bg-black; }
+  .btn-ghost { @apply btn border border-[#E9D9D2] bg-white text-ink hover:border-ink; }
+  .chip { @apply rounded-full border border-[#E9D9D2] bg-white px-4 min-h-[44px] text-sm font-semibold transition hover:border-ink; }
+  .chip-on { @apply bg-ink text-white border-ink; }
+  .card { @apply rounded-[20px] border border-ink-line bg-white; }
+  .input { @apply w-full rounded-xl border border-[#E9D9D2] bg-white px-4 h-12 text-[15px] font-medium outline-none transition focus:border-ink; }
+  .label { @apply flex flex-col gap-1.5 text-[13px] font-semibold text-ink-soft; }
+  .skeleton { @apply rounded-[20px] bg-[linear-gradient(90deg,#F6EDE9_25%,#FDF8F6_50%,#F6EDE9_75%)] bg-[length:200%_100%] animate-shimmer; }
+  .dash-card { @apply rounded-[22px] border border-[#ECE6EE] bg-white p-5; }
+  .table { @apply w-full border-separate border-spacing-0 text-sm; }
+  .table th { @apply border-b border-[#F0EBF1] px-3 py-3 text-left text-xs font-bold text-ink-muted; }
+  .table td { @apply border-b border-[#F0EBF1] px-3 py-3 align-middle; }
+  .table tr:last-child td { @apply border-b-0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

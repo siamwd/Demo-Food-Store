@@ -1,0 +1,82 @@
+New food and branch images are from Wikimedia Commons. Branch photos are
+illustrative and do not claim to depict the actual Demo Store branch locations.
+
+backend/media/foods/mango-cheesecake.jpg
+  "Mango Pineapple Cheesecake in dish" by Gaurav — CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Mango_Pineapple_Cheesecake_in_dish.jpg
+  https://creativecommons.org/licenses/by/4.0/
+
+backend/media/foods/chocolate-lava-cake.jpg
+  "Chocolate Fondant" by FotoosVanRobin — CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Chocolate_Fondant.jpg
+  https://creativecommons.org/licenses/by-sa/2.0/
+
+backend/media/foods/firni.jpg
+  "Dessert - Phirni" by Kumawat10 — CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Dessert_-_Phirni.JPG
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+backend/media/foods/falooda.jpg
+  "Faluda Special" by Rayarakula — CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Faluda_Special_.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+backend/media/foods/rasmalai.jpg
+  "Rasa malai" by Subhransuphotography — CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Rasa_malai.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+backend/media/foods/chicken-caesar-bowl.jpg
+  "Caesar salad with chicken, homemade - Massachusetts" by Daderot — CC0
+  https://commons.wikimedia.org/wiki/File:Caesar_salad_with_chicken,_homemade_-_Massachusetts.jpg
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+backend/media/foods/quinoa-power-salad.jpg
+  "Healthy quinoa salad with dried fruit" by TorbeyCharbel — CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Healthy_quinoa_salad_with_dried_fruit.jpg
+  https://creativecommons.org/licenses/by/4.0/
+
+backend/media/foods/fuchka.jpg
+  "Fuchka Bengali food from Rajshahi" by NahidHossain — CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Fuchka_Bengali_food_from_Rajshahi.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+backend/media/foods/chotpoti.jpg
+  "Chotpoti from Kaliakoir Bangladesh" by Sm faysal — CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Chotpoti_from_Kaliakoir_Bangladesh.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+backend/media/foods/chicken-shawarma.jpg
+  "Handmade Chicken Shawarma Wrap - Lavash" by Andy Li — CC0
+  https://commons.wikimedia.org/wiki/File:Handmade_Chicken_Shawarma_Wrap_-_Lavash.jpg
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+backend/media/foods/grilled-chicken-platter.jpg
+  "Herb-Marinated Chicken Skewers with French Fries" by Sannidhishetty — CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Herb-Marinated_Chicken_Skewers_with_French_Fries.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+backend/media/foods/borhani.jpg
+  "A Glass of Borhani" by DarkSpartan — CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:A_Glass_of_Borhani.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+backend/media/branches/gulshan.jpg
+  "Restaurant Interior - Faridpur Food Village and Party Palace" by Biswarup Ganguly — CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Restaurant_Interior_-_Faridpur_Food_Village_and_Party_Palace_-_Habib-Kalam_Complex_-_Kanaipur_-_N7_-_Faridpur_2015-05-29_2847.JPG
+  https://creativecommons.org/licenses/by/3.0/
+
+backend/media/branches/dhanmondi.jpg
+  "Café Racer, Seattle" by Lukobe — CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Racer,_Seattle.jpg
+  https://creativecommons.org/licenses/by-sa/3.0/
+
+backend/media/branches/uttara.jpg
+  "Illuminated facade of a restaurant serving traditional food with fresh vegetables in Chiyoda, Tokyo" by Basile Morin — CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Illuminated_facade_of_a_restaurant_serving_traditional_food_with_fresh_vegetables_in_Chiyoda,_Tokyo.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+backend/media/branches/mirpur.jpg
+  "Münster, Aasee, Restaurants -- 2019 -- 3464-8" by Dietmar Rabich — CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Aasee,_Restaurants_--_2019_--_3464-8.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
