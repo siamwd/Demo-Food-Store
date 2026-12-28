@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "cd frontend && npm ci",
+  "buildCommand": "bash scripts/vercel-build.sh",
+  "outputDirectory": "frontend/dist",
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 30,
+      "excludeFiles": "{frontend,backend/media,backend/tests}/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/django-admin/(.*)", "destination": "/api/index" },
+    { "source": "/media/(.*)", "destination": "/api/index" },
+    { "source": "/((?!static/|assets/).*)", "destination": "/index.html" }
+  ]
+}
